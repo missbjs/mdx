@@ -118,6 +118,7 @@ const options = {
   ]
 }
 
+/** @type {ReturnType<import('../packages/node-loader/lib/index.js').createLoader>} */
 const {initialize, load} = createLoader(options)
 
 export {initialize, load}

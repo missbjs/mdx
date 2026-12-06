@@ -1,0 +1,1 @@
+export { useMDXComponents, MDXProvider } from './lib/index.js'
